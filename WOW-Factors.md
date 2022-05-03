@@ -1,6 +1,6 @@
 We have implemented the following "WOW" factors in our version of Wordle:
 
-> Hard Mode: similar to the real Wordle, hard mode forces the user to include any correct guessed letters in every subsequent guess until the end of the round.
+> Hard Mode: similar to the real Wordle, hard mode forces the user to include any correctly guessed letters in every subsequent guess until the end of the round.
 
 > User guess distribution bar chart: when the stats page is displayed, the user's guess distribution data are displayed in a horizontal bar graph, also mirroring the real Wordle.
 
